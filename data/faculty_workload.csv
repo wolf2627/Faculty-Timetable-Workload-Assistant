@@ -1,0 +1,26 @@
+FacultyID,Name,Department,Course,HoursPerWeek,TotalWorkload,LabHours,TutorialHours
+F101,Dr. Rajesh Sharma,Computer Science,Data Structures & Algorithms,4,18,2,1
+F102,Prof. Anita Mehta,Computer Science,Artificial Intelligence,3,20,3,2
+F103,Dr. Pradeep Kumar,Computer Science,Database Management Systems,4,16,2,1
+F104,Prof. Sunita Rao,Electrical Engineering,Digital Signal Processing,3,19,3,2
+F105,Dr. Anil Iyer,Mechanical Engineering,Fluid Mechanics,4,17,2,1
+F106,Prof. Meera Singh,Electronics & Communication,Communication Systems,3,21,4,2
+F107,Dr. Vikram Gupta,Civil Engineering,Structural Analysis,4,15,1,2
+F108,Prof. Kavitha Nair,Mathematics,Calculus & Differential Equations,5,22,0,3
+F109,Dr. Ravi Chandra,Physics,Quantum Mechanics,3,14,2,1
+F110,Prof. Deepa Joshi,Chemistry,Organic Chemistry,4,18,3,2
+F111,Dr. Suresh Reddy,Computer Science,Software Engineering,3,19,2,2
+F112,Prof. Manjula Devi,Computer Science,Computer Networks,4,17,2,1
+F113,Dr. Ashok Kumar,Electrical Engineering,Power Systems,3,20,3,2
+F114,Prof. Lakshmi Prasad,Mechanical Engineering,Thermodynamics,4,16,2,1
+F115,Dr. Ganesh Babu,Electronics & Communication,VLSI Design,3,18,3,1
+F116,Prof. Usha Rani,Civil Engineering,Environmental Engineering,3,19,2,2
+F117,Dr. Mohan Das,Mathematics,Statistics & Probability,4,20,0,3
+F118,Prof. Rekha Sinha,Physics,Electromagnetics,3,15,2,1
+F119,Dr. Venkat Rao,Chemistry,Physical Chemistry,4,17,3,2
+F120,Prof. Madhavi Latha,Computer Science,Machine Learning,3,21,3,2
+F121,Dr. Naresh Kumar,Electrical Engineering,Control Systems,4,18,2,2
+F122,Prof. Sridevi Reddy,Mechanical Engineering,Heat Transfer,3,16,2,1
+F123,Dr. Ramesh Chand,Electronics & Communication,Microprocessors,4,19,3,1
+F124,Prof. Padma Devi,Civil Engineering,Concrete Technology,3,17,2,2
+F125,Dr. Kiran Kumar,Mathematics,Linear Algebra,4,18,0,2

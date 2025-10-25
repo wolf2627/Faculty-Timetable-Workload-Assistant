@@ -1,0 +1,68 @@
+COLLEGE FACULTY MANAGEMENT AND ACADEMIC POLICIES
+
+1. FACULTY WORKLOAD POLICIES
+   - Maximum teaching load per faculty: 22 hours per week (including lectures, labs, and tutorials)
+   - Minimum teaching load per faculty: 14 hours per week
+   - Laboratory sessions count as 1.5x regular lecture hours for workload calculation
+   - Tutorial sessions count as 0.5x regular lecture hours
+   - No faculty should have more than 4 consecutive teaching hours without a break
+   - Mandatory 30-minute break required between consecutive 3-hour teaching sessions
+   - Faculty should have at least one completely free day per week for research activities
+
+2. SCHEDULING CONSTRAINTS
+   - Classes can be scheduled between 9:00 AM to 5:00 PM, Monday through Saturday
+   - No classes scheduled during lunch hours (1:00 PM - 2:00 PM)
+   - Laboratory sessions must be minimum 2 hours duration
+   - Tutorial sessions are typically 1 hour duration
+   - Same course cannot be scheduled on consecutive days for the same class
+   - Faculty cannot be assigned to more than 2 different departments simultaneously
+
+3. ROOM ALLOCATION POLICIES
+   - Laboratory courses must be conducted in designated lab rooms only
+   - Theory classes can be conducted in regular classrooms or lecture halls
+   - Room capacity must exceed student count by at least 10% for safety compliance
+   - Smart classrooms (with projectors) preferred for technical subjects
+   - Labs must have proper ventilation and safety equipment as per course requirements
+
+4. ACADEMIC CALENDAR CONSTRAINTS
+   - Semester duration: 16 weeks (excluding examination weeks)
+   - Mid-semester examinations: Week 8-9 of each semester
+   - End-semester examinations: After completion of 16 weeks
+   - Faculty must complete minimum 90% of syllabus before end-semester exams
+   - Makeup classes allowed only on Saturdays with prior approval
+
+5. FACULTY EXPERTISE MATCHING
+   - Faculty can only be assigned courses within their area of expertise
+   - Cross-departmental teaching requires approval from both department heads
+   - New faculty members should not be assigned more than 18 hours per week in first semester
+   - Visiting faculty limited to maximum 12 hours per week
+
+6. STUDENT-FACULTY RATIO GUIDELINES
+   - Theory classes: Maximum 60 students per faculty
+   - Laboratory sessions: Maximum 25 students per faculty
+   - Tutorial sessions: Maximum 30 students per faculty
+   - Project guidance: Maximum 8 students per faculty per semester
+
+7. RESOURCE ALLOCATION POLICIES
+   - Each department allocated specific time slots for laboratory usage
+   - Shared resources (like computer labs) require advance booking
+   - Equipment maintenance schedules must not conflict with scheduled classes
+   - Backup arrangements required for critical laboratory equipment
+
+8. QUALITY ASSURANCE MEASURES
+   - Minimum 85% attendance required for faculty in scheduled classes
+   - Student feedback collection mandatory at mid and end of semester
+   - Peer review of teaching methods conducted annually
+   - Faculty development programs: Minimum 40 hours per academic year
+
+9. EMERGENCY PROTOCOLS
+   - Substitute arrangements required for faculty absence exceeding 3 days
+   - Alternative delivery methods (online/recorded) for extended disruptions
+   - Emergency contact protocols for sudden schedule changes
+   - Weather-related cancellation procedures clearly defined
+
+10. ADMINISTRATIVE REQUIREMENTS
+    - Attendance records must be maintained digitally and updated weekly
+    - Grade submission deadlines: Within 7 days of examination completion
+    - Course completion certificates required from faculty before semester end
+    - Annual performance review includes teaching load analysis and student outcomes

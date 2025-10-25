@@ -1,0 +1,42 @@
+Day,Time,Course,Faculty,Room,Department,Year,Semester,StudentCount
+Monday,09:00-10:00,Data Structures & Algorithms,Dr. Rajesh Sharma,CSE-201,Computer Science,2,3,45
+Monday,10:00-11:00,Calculus & Differential Equations,Prof. Kavitha Nair,MATH-101,Mathematics,1,1,60
+Monday,11:00-12:00,Digital Signal Processing,Prof. Sunita Rao,EEE-301,Electrical Engineering,3,5,38
+Monday,12:00-13:00,Organic Chemistry,Prof. Deepa Joshi,CHEM-201,Chemistry,2,3,42
+Monday,14:00-15:00,Fluid Mechanics,Dr. Anil Iyer,ME-202,Mechanical Engineering,2,4,40
+Monday,15:00-16:00,Communication Systems,Prof. Meera Singh,ECE-301,Electronics & Communication,3,5,35
+Monday,16:00-17:00,Structural Analysis,Dr. Vikram Gupta,CE-302,Civil Engineering,3,6,30
+Tuesday,09:00-10:00,Artificial Intelligence,Prof. Anita Mehta,CSE-301,Computer Science,3,5,42
+Tuesday,10:00-11:00,Quantum Mechanics,Dr. Ravi Chandra,PHY-301,Physics,3,5,25
+Tuesday,11:00-12:00,Power Systems,Dr. Ashok Kumar,EEE-401,Electrical Engineering,4,7,32
+Tuesday,12:00-13:00,Thermodynamics,Prof. Lakshmi Prasad,ME-301,Mechanical Engineering,3,5,38
+Tuesday,14:00-15:00,VLSI Design,Dr. Ganesh Babu,ECE-401,Electronics & Communication,4,7,28
+Tuesday,15:00-16:00,Environmental Engineering,Prof. Usha Rani,CE-401,Civil Engineering,4,7,25
+Tuesday,16:00-17:00,Statistics & Probability,Dr. Mohan Das,MATH-201,Mathematics,2,4,55
+Wednesday,09:00-10:00,Database Management Systems,Dr. Pradeep Kumar,CSE-202,Computer Science,2,4,48
+Wednesday,10:00-11:00,Electromagnetics,Prof. Rekha Sinha,PHY-201,Physics,2,3,35
+Wednesday,11:00-12:00,Control Systems,Dr. Naresh Kumar,EEE-302,Electrical Engineering,3,6,36
+Wednesday,12:00-13:00,Physical Chemistry,Dr. Venkat Rao,CHEM-301,Chemistry,3,5,30
+Wednesday,14:00-15:00,Heat Transfer,Prof. Sridevi Reddy,ME-401,Mechanical Engineering,4,7,34
+Wednesday,15:00-16:00,Microprocessors,Dr. Ramesh Chand,ECE-201,Electronics & Communication,2,4,40
+Wednesday,16:00-17:00,Concrete Technology,Prof. Padma Devi,CE-301,Civil Engineering,3,5,28
+Thursday,09:00-10:00,Software Engineering,Dr. Suresh Reddy,CSE-302,Computer Science,3,6,44
+Thursday,10:00-11:00,Linear Algebra,Dr. Kiran Kumar,MATH-301,Mathematics,3,5,50
+Thursday,11:00-12:00,Machine Learning,Prof. Madhavi Latha,CSE-401,Computer Science,4,7,40
+Thursday,12:00-13:00,Computer Networks,Prof. Manjula Devi,CSE-303,Computer Science,3,6,46
+Thursday,14:00-15:00,Data Structures Lab,Dr. Rajesh Sharma,CSE-LAB1,Computer Science,2,3,22
+Thursday,15:00-16:00,Digital Signal Processing Lab,Prof. Sunita Rao,EEE-LAB2,Electrical Engineering,3,5,19
+Thursday,16:00-17:00,Chemistry Lab,Prof. Deepa Joshi,CHEM-LAB1,Chemistry,2,3,21
+Friday,09:00-10:00,AI Lab,Prof. Anita Mehta,CSE-LAB2,Computer Science,3,5,21
+Friday,10:00-11:00,Physics Lab,Dr. Ravi Chandra,PHY-LAB1,Physics,3,5,12
+Friday,11:00-12:00,Power Systems Lab,Dr. Ashok Kumar,EEE-LAB3,Electrical Engineering,4,7,16
+Friday,12:00-13:00,Fluid Mechanics Lab,Dr. Anil Iyer,ME-LAB1,Mechanical Engineering,2,4,20
+Friday,14:00-15:00,Communication Lab,Prof. Meera Singh,ECE-LAB1,Electronics & Communication,3,5,17
+Friday,15:00-16:00,VLSI Lab,Dr. Ganesh Babu,ECE-LAB2,Electronics & Communication,4,7,14
+Friday,16:00-17:00,Structural Analysis Lab,Dr. Vikram Gupta,CE-LAB1,Civil Engineering,3,6,15
+Saturday,09:00-10:00,Database Lab,Dr. Pradeep Kumar,CSE-LAB3,Computer Science,2,4,24
+Saturday,10:00-11:00,Tutorial - Calculus,Prof. Kavitha Nair,MATH-TUT1,Mathematics,1,1,30
+Saturday,11:00-12:00,Tutorial - Data Structures,Dr. Rajesh Sharma,CSE-TUT1,Computer Science,2,3,22
+Saturday,12:00-13:00,Tutorial - Digital Circuits,Prof. Sunita Rao,EEE-TUT1,Electrical Engineering,3,5,19
+Saturday,14:00-15:00,ML Lab,Prof. Madhavi Latha,CSE-LAB4,Computer Science,4,7,20
+Saturday,15:00-16:00,Microprocessor Lab,Dr. Ramesh Chand,ECE-LAB3,Electronics & Communication,2,4,20
